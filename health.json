@@ -1,13 +1,9 @@
 {
   "TAIEX": {
-    "failing_runs": 1,
-    "since": "2026-12-01 12:28",
-    "last_problem": "FMTQIK 2026-12: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+    "failing_runs": 0
   },
   "TWSE": {
-    "failing_runs": 1,
-    "since": "2026-12-01 12:28",
-    "last_problem": "fetch_twse index 2026-11-25: no valid reply, will retry next run"
+    "failing_runs": 0
   },
   "TPEx": {
     "failing_runs": 0
