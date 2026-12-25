@@ -9,7 +9,9 @@
     "failing_runs": 0
   },
   "TAIFEX": {
-    "failing_runs": 0
+    "failing_runs": 1,
+    "since": "2026-12-26 03:26",
+    "last_problem": "TAIFEX: HTTPError: 403 Client Error: Forbidden for url: https://www.taifex.com.tw/cht/3/futContractsDateDown"
   },
   "NDC": {
     "failing_runs": 0
